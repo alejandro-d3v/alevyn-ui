@@ -1,21 +1,16 @@
 Alevyn UI
+Reusable Angular Component Library
 
-<p align="center">
-<strong>Reusable Angular Component Library</strong>
-<br />
 Build faster. Reuse smarter.
-</p>
 
-<p align="center">
 A modular, scalable and customizable component library built with Angular 21 and TypeScript Strict.
-</p>
 
 <p align="center">
-![Angular](https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white)
-![SCSS](https://img.shields.io/badge/Styles-SCSS-CC6699?logo=sass&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+<img src="https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white" alt="Angular 21" />
+<img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white" alt="TypeScript Strict" />
+<img src="https://img.shields.io/badge/Styles-SCSS-CC6699?logo=sass&logoColor=white" alt="SCSS" />
+<img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
+<img src="https://img.shields.io/badge/Status-In%20Development-orange" alt="In Development" />
 </p>
 
 Overview
@@ -55,8 +50,7 @@ text
 alevyn-ui/
 │
 ├── projects/
-│   │
-│   ├── showcase/                   # Demo application
+│   ├── showcase/                     # Demo application
 │   │   └── src/
 │   │       ├── app/
 │   │       │   ├── pages/
@@ -64,7 +58,7 @@ alevyn-ui/
 │   │       │   └── app.routes.ts
 │   │       └── styles.scss
 │   │
-│   └── alevyn-ui/                  # Main component library
+│   └── alevyn-ui/                    # Main component library
 │       ├── src/
 │       │   ├── lib/
 │       │   │   ├── primitives/
@@ -101,9 +95,9 @@ alevyn-ui/
 │       ├── ng-package.json
 │       └── package.json
 │
-├── docs/                           # Additional documentation
+├── docs/                             # Additional documentation
 ├── .github/
-│   └── workflows/                  # CI/CD workflows
+│   └── workflows/                    # CI/CD workflows
 │
 ├── angular.json
 ├── tsconfig.json
@@ -111,9 +105,7 @@ alevyn-ui/
 ├── README.md
 └── LICENSE
 
-
 The architecture may evolve as the library grows. Not all directories need to be implemented from the beginning.
-
 Component Categories
 
 Alevyn UI organizes its components into functional categories.
@@ -311,9 +303,7 @@ scss
   --av-radius-lg: 0.75rem;
 }
 
-
-Planned theme capabilities:
-
+Planned Theme Capabilities
 Light Theme
 Dark Theme
 Custom Themes
@@ -412,9 +402,7 @@ import { ButtonComponent } from 'alevyn-ui';
 })
 export class ExampleComponent {}
 
-
 The import name and installation instructions will be updated when the npm package is published.
-
 Roadmap
 
 Alevyn UI will be developed incrementally, prioritizing the foundation and the most frequently used components.
@@ -489,12 +477,10 @@ You are free to use, copy, modify and distribute this project, including for per
 
 See the LICENSE file for more information.
 
-Alevyn UI
-
-Build faster. Reuse smarter.
-
-Designed to make Angular development more consistent, modular and reusable.
-
 <p align="center">
-Made with Angular + TypeScript
+<strong>Alevyn UI</strong>
+<br />
+Build faster. Reuse smarter.
+<br />
+<sub>Made with Angular + TypeScript</sub>
 </p>
